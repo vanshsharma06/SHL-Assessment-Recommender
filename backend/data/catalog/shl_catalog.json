@@ -1,0 +1,112 @@
+[
+  {
+    "assessment_name": "OPQ32",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/opq32/",
+    "description": "The Occupational Personality Questionnaire (OPQ32) is one of the most widely used and respected personality assessments in the world. It measures 32 personality traits that are critical to workplace performance.",
+    "skills": ["personality", "behavioral", "leadership", "communication", "teamwork"],
+    "category": "Personality & Behavioral",
+    "duration": "30-40 minutes",
+    "remote_testing_support": true,
+    "adaptive_support": false,
+    "test_type": "Personality Assessment"
+  },
+  {
+    "assessment_name": "Verify G+",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-g-plus/",
+    "description": "Verify G+ is a comprehensive cognitive ability assessment that measures verbal, numerical, and inductive reasoning skills. It's designed to predict job performance across a wide range of roles.",
+    "skills": ["verbal", "numerical", "inductive", "reasoning", "critical thinking"],
+    "category": "Cognitive & Ability",
+    "duration": "30-45 minutes",
+    "remote_testing_support": true,
+    "adaptive_support": true,
+    "test_type": "Cognitive Ability Test"
+  },
+  {
+    "assessment_name": "MQ",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/motivation-questionnaire/",
+    "description": "The Motivation Questionnaire (MQ) assesses an individual's motivation across 18 dimensions, helping organizations understand what drives their employees and candidates.",
+    "skills": ["motivation", "behavioral", "engagement", "performance"],
+    "category": "Personality & Behavioral",
+    "duration": "20-30 minutes",
+    "remote_testing_support": true,
+    "adaptive_support": false,
+    "test_type": "Personality Assessment"
+  },
+  {
+    "assessment_name": "SJT",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/situational-judgement-test/",
+    "description": "Situational Judgement Tests (SJT) present candidates with realistic work scenarios and ask them to choose the most effective response. They measure judgment, decision-making, and behavioral tendencies.",
+    "skills": ["situational judgement", "decision making", "problem solving", "behavioral"],
+    "category": "Situational Judgement",
+    "duration": "20-30 minutes",
+    "remote_testing_support": true,
+    "adaptive_support": false,
+    "test_type": "Situational Judgement Test"
+  },
+  {
+    "assessment_name": "Verify Coding",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-coding/",
+    "description": "Verify Coding assessments evaluate technical skills across multiple programming languages including Java, Python, JavaScript, C++, and C#. They measure code quality, efficiency, and problem-solving abilities.",
+    "skills": ["coding", "programming", "java", "python", "javascript", "c++", "c#", "technical"],
+    "category": "Technical & Coding",
+    "duration": "30-60 minutes",
+    "remote_testing_support": true,
+    "adaptive_support": true,
+    "test_type": "Technical Assessment"
+  },
+  {
+    "assessment_name": "Verify Numerical Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-numerical-reasoning/",
+    "description": "Verify Numerical Reasoning measures the ability to understand and manipulate numerical information. It's essential for roles that require data analysis, financial calculations, or quantitative decision-making.",
+    "skills": ["numerical", "data analysis", "quantitative", "mathematics", "reasoning"],
+    "category": "Cognitive & Ability",
+    "duration": "15-20 minutes",
+    "remote_testing_support": true,
+    "adaptive_support": true,
+    "test_type": "Reasoning Test"
+  },
+  {
+    "assessment_name": "Verify Verbal Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-verbal-reasoning/",
+    "description": "Verify Verbal Reasoning assesses the ability to understand written information and draw logical conclusions. It's critical for roles involving communication, report writing, or information analysis.",
+    "skills": ["verbal", "communication", "reading comprehension", "reasoning", "critical thinking"],
+    "category": "Cognitive & Ability",
+    "duration": "15-20 minutes",
+    "remote_testing_support": true,
+    "adaptive_support": true,
+    "test_type": "Reasoning Test"
+  },
+  {
+    "assessment_name": "Verify Inductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-inductive-reasoning/",
+    "description": "Verify Inductive Reasoning measures the ability to detect underlying patterns and logical rules. It's particularly relevant for roles requiring problem-solving, analytical thinking, and innovation.",
+    "skills": ["inductive", "pattern recognition", "logical", "problem solving", "analytical"],
+    "category": "Cognitive & Ability",
+    "duration": "15-20 minutes",
+    "remote_testing_support": true,
+    "adaptive_support": true,
+    "test_type": "Reasoning Test"
+  },
+  {
+    "assessment_name": "Customer Service Questionnaire",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/customer-service-questionnaire/",
+    "description": "The Customer Service Questionnaire (CSQ) assesses the key competencies required for customer-facing roles, including service orientation, communication, and problem-solving skills.",
+    "skills": ["customer service", "communication", "problem solving", "service orientation"],
+    "category": "Personality & Behavioral",
+    "duration": "15-20 minutes",
+    "remote_testing_support": true,
+    "adaptive_support": false,
+    "test_type": "Personality Assessment"
+  },
+  {
+    "assessment_name": "Sales Potential Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sales-potential-assessment/",
+    "description": "The Sales Potential Assessment evaluates traits and behaviors associated with successful sales performance, including drive, resilience, persuasion, and relationship-building skills.",
+    "skills": ["sales", "persuasion", "communication", "resilience", "relationship building"],
+    "category": "Personality & Behavioral",
+    "duration": "20-30 minutes",
+    "remote_testing_support": true,
+    "adaptive_support": false,
+    "test_type": "Personality Assessment"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from app.config import settings; print\\('Config loaded successfully'\\)\")",
+      "Bash(python -c \"from app.models.schemas import ChatRequest, ChatResponse, HealthResponse, Message, Recommendation; print\\('Schemas loaded successfully'\\)\")",
+      "Bash(python -c \"from app.services.llm_service import LLMService, Intent; print\\('LLM service loaded successfully'\\)\")",
+      "Bash(python -c \"from app.main import app; print\\('Main app loaded successfully'\\)\")",
+      "Bash(timeout 10 python -m uvicorn app.main:app --port 8000)",
+      "Bash(python -c ' *)",
+      "Bash(python -c \"from app.rag.vector_store import VectorStore, RAGRetriever; print\\('Vector store loaded successfully'\\)\")",
+      "Bash(python -m uvicorn app.main:app --port 8000 --host 0.0.0.0)",
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(pkill -f \"uvicorn app.main:app\")",
+      "WebSearch",
+      "WebFetch(domain:costgoat.com)",
+      "WebFetch(domain:openrouter.ai)"
+    ]
+  }
+}
